@@ -2,7 +2,7 @@
 
 **Analytics Engineer**
 
-I build production dbt pipelines and the AI-native workflows on top of them. I spent two and a half years building and maintaining production dbt at Association Analytics, then worked customer-facing as a Solutions Architect at dbt Labs and, most recently, CorralData, where I built Claude skills that turned client calls into dashboards. Cornell BS in Information Science (Data Science). Based in LA.
+I build production dbt pipelines and the AI-native workflows on top of them. I spent two and a half years building and maintaining production dbt at Association Analytics, then worked customer-facing as a Solutions Architect at dbt Labs and, most recently, CorralData, where I built Claude skills that turned client calls into dashboards. Cornell BA in Information Science (Data Science). Based in LA.
 
 🔭 Open to remote, hybrid, or onsite (LA metro) **Analytics Engineer** roles.
 
