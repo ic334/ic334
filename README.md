@@ -1,15 +1,15 @@
 # Hi, I'm Isaac 👋
 
-**Solutions Architect · Sales Engineer · Analytics Engineer**
+**Analytics Engineer**
 
-I came up through analytics engineering, building production dbt pipelines, then moved into pre-sales at dbt Labs and, most recently, CorralData, where I built AI-native workflow tooling. I know the modern data stack from both sides: the building and the selling. Cornell BS in Information Science (Data Science). Based in LA.
+I build production dbt pipelines and the AI-native workflows on top of them. I spent two and a half years building and maintaining production dbt at Association Analytics, then worked customer-facing as a Solutions Architect at dbt Labs and, most recently, CorralData, where I built Claude skills that turned client calls into dashboards. Cornell BA in Information Science (Data Science). Based in LA.
 
-🔭 Open to remote, hybrid, or onsite (LA metro) **Solutions Architect**, **Sales Engineer**, and **Analytics Engineer** roles.
+🔭 Open to remote, hybrid, or onsite (LA metro) **Analytics Engineer** roles.
 
 ### Featured
 
-- 🎧 **[dbt-spotify-analytics](https://github.com/ic334/dbt-spotify-analytics)** — dbt + DuckDB project modeling ~30k Spotify tracks into a tested star schema, with docs and lineage. Runs on any laptop, no cloud account.
-- 🌐 **[Portfolio & case studies](https://ic334.github.io)** — what I've built and shipped.
+- 🎧 **[dbt-spotify-analytics](https://github.com/ic334/dbt-spotify-analytics)**: dbt + DuckDB project modeling ~30k Spotify tracks into a tested star schema, with docs and lineage. Runs on any laptop, no cloud account.
+- 🌐 **[Portfolio & case studies](https://ic334.github.io)**: what I've built and shipped.
 
 ### Working with
 
